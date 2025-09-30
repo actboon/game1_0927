@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>忍ばない - Shinobanai</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="gameTitle">
+            <h1>忍ばない</h1>
+            <p>堂々と走る忍者のアクションゲーム</p>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div id="gameUI">
+            <div id="score">スコア: <span id="scoreValue">0</span></div>
+            <div id="highScore">ハイスコア: <span id="highScoreValue">0</span></div>
+            <div id="gameStatus">
+                <button id="startButton">ゲーム開始</button>
+                <button id="restartButton" style="display: none;">リトライ</button>
+            </div>
+        </div>
+        
+        <div id="instructions">
+            <p>📱 タップまたはスペースキーでジャンプ</p>
+            <p>🏃‍♂️ 忍者は堂々と走り続けます</p>
+        </div>
+        
+        <div id="gameOver" style="display: none;">
+            <h2>ゲームオーバー</h2>
+            <p>忍者らしくない結末でした...</p>
+            <p>最終スコア: <span id="finalScore">0</span></p>
+        </div>
+    </div>
+    
+    <script src="src/game.js"></script>
+</body>
+</html>
